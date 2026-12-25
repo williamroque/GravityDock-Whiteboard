@@ -11,7 +11,12 @@
       "id": "whiteboard:data",
       "label": "Whiteboard Data",
       "color": "#9b59b6",
-      "compatibleWith": ["core:any"]
+      "compatibleWith": [
+        "core:any"
+      ]
     }
-  ]
+  ],
+  "author": "Gravity Dock",
+  "license": "MIT",
+  "minAppVersion": "1.1.0"
 }
