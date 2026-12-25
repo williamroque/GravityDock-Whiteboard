@@ -4,6 +4,7 @@ import { syncBoardWithSvgInputs } from '../utils/svgSync';
 export class WhiteboardNode extends InteractiveNode {
     readonly typeId = 'whiteboard:editor';
     readonly displayName = 'Whiteboard';
+    readonly description = 'Provides an interactive Excalidraw whiteboard canvas that syncs optional SVG inputs and outputs board data.';
     readonly nodeInterface = 'interactive';
     readonly category = { name: 'Whiteboard', accent: 'purple-500' } as any;
     readonly visible = true;

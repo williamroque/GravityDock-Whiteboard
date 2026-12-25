@@ -4,6 +4,7 @@ import { exportToSvg } from '@excalidraw/excalidraw';
 export class RenderWhiteboardNode extends RenderNode {
     readonly typeId = 'whiteboard:render';
     readonly displayName = 'Render Whiteboard';
+    readonly description = 'Exports whiteboard data to an SVG render output using Excalidraw.';
     readonly category = { name: 'Whiteboard', accent: 'purple-500' } as any;
     readonly visible = true;
     

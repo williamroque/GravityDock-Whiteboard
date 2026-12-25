@@ -3,6 +3,7 @@ import { BaseNode } from '@gravitydock/types';
 export class ExtractWhiteboardTextNode extends BaseNode {
     readonly typeId = 'whiteboard:extractText';
     readonly displayName = 'Extract Whiteboard Text';
+    readonly description = 'Extracts the text content of all text elements from a whiteboard as an array of strings.';
     readonly category = { name: 'Whiteboard', accent: 'purple-500' } as any;
     readonly visible = true;
     
